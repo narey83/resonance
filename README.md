@@ -26,11 +26,11 @@
 > other project files are kept on private local infrastructure until beta testing
 > is ready. There is no public download yet.
 
-**Resonance is an actively developed, experimental music platform.**
+**Resonance is a self-hosted music library, streaming player and DJ preparation workspace.**
 
-Resonance is an ongoing project exploring a modern music listening experience, combining music management, playback, audio processing, visualisation and intelligent music analysis.
+It brings your own music collection into a searchable library, streams it through web and mobile apps, and analyses tracks for BPM, key, loudness and waveforms. You can organise tracks into smart crates, plan sets and rehearse transitions. Soulseek search and transfers are also built in.
 
-The project is currently in development. Features, architecture and interfaces are subject to change, and it is not yet intended for production use.
+Resonance is still in development and is not yet intended for production use. Features, architecture and interfaces may change.
 
 I'm sharing development progress here and welcome interest from other developers and music enthusiasts.
 
