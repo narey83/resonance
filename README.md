@@ -1,8 +1,8 @@
 <div align="center">
   <img src="frontend/public/favicon.svg" width="96" height="96" alt="Resonance logo">
   <h1>Resonance</h1>
-  <p><strong>A self-hosted music streaming app with library management and DJ tools.</strong></p>
-  <p>Stream your music, organise your collection, plan sets and rehearse transitions.</p>
+  <p><strong>A self-hosted music library, streaming player and DJ workspace.</strong></p>
+  <p>Organise your music, edit beatgrids and cues, and rehearse a set before you play it.</p>
   <p>
     <a href="#what-resonance-does">Features</a> ·
     <a href="#screenshots">Screenshots</a> ·
@@ -19,128 +19,124 @@
   </p>
 </div>
 
----
+> **Pre-beta · 14 December 2026**
+>
+> This repository shares the project overview and screenshots. The source remains private and there is no public download yet.
 
-> **Pre-beta status:** Resonance is still in development. This GitHub repository
-> shares the project overview, app screenshots and licence. The source code and
-> other project files are kept on private local infrastructure until beta testing
-> is ready. There is no public download yet.
-
-**Resonance is a self-hosted music library, streaming player and DJ preparation workspace.**
-
-It brings your own music collection into a searchable library, streams it through web and mobile apps, and analyses tracks for BPM, key, loudness and waveforms. You can organise tracks into smart crates, plan sets and rehearse transitions. Soulseek search and transfers are also built in.
-
-Resonance is still in development and is not yet intended for production use. Features, architecture and interfaces may change.
-
-I'm sharing development progress here and welcome interest from other developers and music enthusiasts.
-
-### Current status
-
-- 🚧 Currently in development
-- 🧪 Experimental features
-- 🛠️ Architecture and functionality evolving
-
-Resonance brings together music streaming, a persistent music catalogue, automatic preparation, metadata enrichment and set planning. Its Soulseek integration provides network search, shared-folder browsing, transfers and community features. The web workspace is designed for desktop screens; a separate Expo/React Native app provides mobile access. The application uses SQLite by default, with PostgreSQL also supported.
-
-Documentation updated **21 October 2026**. This is a snapshot of the current source, not a fixed feature commitment. Features, defaults, interfaces and compatibility can change as development continues.
-
-Resonance is a modified version of [slskd](https://github.com/slskd/slskd). It is not maintained by, endorsed by, or affiliated with the slskd project or its author(s).
+<div align="center">
+  <a href="docs/screenshots/waveform-editor.png"><img src="docs/screenshots/waveform-editor.png" alt="The Grid editor with kick attacks, bass, mids and highs aligned to beat markers" width="1100"></a>
+  <p><em>Checking the beatgrid against kick attacks in the 32-beat view. <a href="#screenshots">Explore the gallery</a></em></p>
+</div>
 
 ## What Resonance does
 
-### Find and transfer
+Resonance indexes the music folders on your server and streams the same collection to your browser or phone. You can find new music through Soulseek, organise it alongside your existing files and take a playlist from the first listen through to a rehearsed DJ set.
 
-- Search Soulseek with inline filters for bitrate, size, duration, folder contents, encoding, and excluded terms.
-- Browse a user's complete share tree and download individual files or entire folders.
-- Manage live uploads and downloads with priorities, queue strategies, retry policies, speed limits, quotas, and time-based QoS.
-- Protect the service with IP lists, user groups, leecher detection, and browse/search rate limiting.
+### Build a music library
 
-### Organise and prepare
+Browse by artist, album, folder, genre or year. **Back** retraces your steps through the library, and reopening it restores your view in each browser tab. Resume a paused track from its row or download the original audio from its menu.
 
-- Browse a SQLite- or PostgreSQL-backed catalogue by artist, album, genre, year, folder, or recently added.
-- Automatically queue newly indexed tracks for analysis, including files arriving through Soulseek, `yt-dlp` and folders added under configured library roots.
-- Prepare BPM, key, waveforms and loudness. Optional independent workers add beats/downbeats, genre, energy, vocal regions and phrase labels.
-- Use saved table layouts, DJ filters, analysis status, track inspection and selection actions; build smart crates that update with the library.
-- Edit tags in bulk and enrich metadata through MusicBrainz, Discogs, Last.fm, and Deezer.
-- Convert audio, detect duplicates, and ingest tracks or subscriptions through `yt-dlp`.
+Use a **smart crate** for a collection that changes with your library, such as newly added tracks between 135 and 140 BPM. Use a **playlist** when the exact tracks and their order matter. Share a playlist by token link, export it as `.m3u` or download a `.zip`.
 
-### Plan and rehearse sets
+### Prepare and edit tracks
 
-- Compare key, tempo, genre evidence, energy and phrase timing before a transition.
-- Preview the end of one track against the start of the next, with synced playback and a crossfader.
-- Save and reorder set plans, then rehearse their handovers at one fixed master tempo, defaulting to the first track.
-- See explicit warnings for genre mismatches, missing analysis and unsupported tempo/timing combinations. Compatibility suggestions do not guarantee a good musical blend.
+1. **Analyse the audio.** Basic analysis measures BPM, key, loudness and waveform peaks. With additional workers, Enhanced analysis adds beat and downbeat timing, genre, energy, vocals and phrase estimates. Custom enhanced lets you choose measurements.
+2. **Check the rhythm.** Zoom up to 256× and compare kick attacks with bass, mids and highs. Nudge the grid, tap a tempo, add tempo anchors and audition loops. Undo or redo edits before saving.
+3. **Mark the mix.** Label up to eight cue points on beats or at the playhead. You can also save automatic suggestions as listening bookmarks and include them as USB hot cues.
 
-### Play and share
+Newly indexed music can enter the background queue automatically. Track Analysis shows coverage, waiting jobs and failures. The Waveform button and library badges show analysis progress while you browse.
 
-- Use the docked player with BPM/key/LUFS, level meters, queue controls and waveform seeking.
-- Toggle beatgrids, vocal regions and coloured DJ or musical phrases; inspect waveform detail from Normal through 256×.
-- Bypass all audio processing, or enable subtle adjustments and explicitly unlock advanced controls.
-- Choose Daylight, AMOLED, Midnight, Ultraviolet or Ember themes. Interface scale makes the desktop workspace more compact, with 100% as normal size and an automatic sizing option.
-- Cast to discovered DLNA renderers or expose the library as a DLNA/UPnP media server.
-- Use the Expo/React Native companion app for search, transfers, playback, library browsing, chat, and administration.
-- Create, edit, delete and publish mixtapes, with token-protected public playback and `.m3u` or `.zip` downloads.
+### Plan and rehearse a set
 
-### Prepare DJ hardware exports
+Arrange tracks in **Set Planner** and choose a master tempo, or start with the first track’s BPM. Preview the outgoing and incoming sections side by side, then step through the handovers in full-set rehearsal. The player flags missing analysis, genre conflicts and transitions where tempo sync is unavailable.
 
-- Start a USB export from the library or the Export wizard, including tracks selected through folders.
-- Prepare classic and OneLibrary databases, playlists, waveforms and beatgrids using the optional export worker.
-- Use one desktop helper for USB transfer and Network Link. Network Link serves the prepared whole library and checks for updates automatically.
+### Listen on the web and on mobile
 
-These DJ hardware features are **experimental**. Physical player acceptance is still pending; network support depends on the player's LINK EXPORT capabilities. Installer signing and native Windows/Linux validation also remain outstanding.
+- **Resonance Studio** remembers separate headphone and speaker settings. Tune the eight-band EQ, adjust dynamics and stereo width, and compare the processed sound with the original at matched levels.
+- **Android and iOS** offer server browsing, background playback, playlists, offline crates, preparation notes and listening bookmarks. Android can also copy local audio to a folder or USB drive.
+- **Casting** uses DLNA on the web and Google Cast in the mobile apps. Resonance can also serve a library over DLNA/UPnP.
 
-### Take the library mobile
+### Take a set to DJ equipment
 
-- Use the Android or iOS companion app to browse your server library, stream music and manage mixtapes.
-- Open a full-screen player with artwork, waveform seeking, queue controls and available BPM, key, LUFS and genre information.
-- Search Soulseek, manage server transfers, browse shares, use rooms/chat and access administration according to your role.
-- Choose Light, Dark, AMOLED, Midnight or system appearance, and Automatic, Original or Data saver streaming quality.
-- Android also implements a local audio library, Android Auto, an optional player overlay over other apps and copying local tracks to a chosen folder or USB storage. These have different platform requirements from iOS and from the desktop DJ hardware export.
+| Workflow | How it works |
+| --- | --- |
+| USB Export | Prepare a playlist, smart crate or folder for classic or OneLibrary players. Select a drive on a paired computer. Resonance Remote writes and verifies the files after you confirm. |
+| USB Library Manager | Read an attached drive’s classic database, filter by playlist and check for missing audio or analysis files. On supported Macs, add sets to an existing dual-library drive. |
+| Network Link | Serve prepared tracks directly from the backend on the players’ LAN, or pair a computer running Resonance Remote at another venue. See local and remote equipment in one view. |
 
-The apps are in active development: features and design can change, with more features being added.
+**DJ hardware support is experimental.** USB and LINK EXPORT support vary by model. Physical browsing, loading, playback and cue behaviour still need validation. Android’s file copy does not create a DJ database.
 
-### Operate it your way
+### Find music and manage the server
 
-- Use JWT, API-key, or trusted reverse-proxy authentication with built-in and custom roles.
-- Run a controller with remote transfer agents for distributed storage and downloads.
-- Integrate FTP, webhooks, scripts, Pushbullet, Gluetun, UPnP, Prometheus, and Grafana Loki.
-- Inspect transfer analytics, peer geography, queue health, events, logs, databases, and HTTP captures from the UI.
-- Store logs in the database by default, or select Disk or Both. Migrate PostgreSQL data to a separate SQLite instance using the explicit migration tool.
+- Search Soulseek, browse shares, manage transfers and chat in rooms or private conversations. Uploads are grouped by recipient and folder. Interrupted requests can wait for a recipient to reconnect.
+- Edit tags, look up metadata, check for duplicates, convert audio and manage `yt-dlp` subscriptions.
+- Manage accounts, roles, sessions and API keys. Monitor transfer queues, analytics and logs. Use SQLite by default or configure PostgreSQL.
+- Connect remote transfer agents, set speed limits and quotas, or integrate webhooks, scripts, Prometheus and Grafana Loki.
 
 ## Screenshots
 
-Captured **21 October 2026** from the isolated 15-track test library, with enhanced analysis and export workers configured. The gallery shows the current desktop design in Midnight and Daylight. Screens and features can change as development continues.
+The web gallery was captured on **14 December 2026** in Midnight and Daylight. It uses selected tracks and their saved waveforms, with example sets, queue data, computers, drives and players. Select any image to see it at full resolution.
 
-<div align="center">
-  <a href="docs/screenshots/library.png"><img src="docs/screenshots/library.png" alt="Resonance Midnight library showing track analysis status, BPM, key and the docked player with coloured DJ phrases" width="1000"></a>
-  <p><em>The music workspace: analysed tracks, a persistent player and phrase-coloured waveforms.</em></p>
-</div>
+| Albums | Tracks |
+| :---: | :---: |
+| <a href="docs/screenshots/albums.png"><img src="docs/screenshots/albums.png" alt="Daylight album browser with artwork, sorting and an alphabetical index" width="460"></a> | <a href="docs/screenshots/library.png"><img src="docs/screenshots/library.png" alt="Tracks with waveform previews, keys, tempos and the docked player" width="460"></a> |
+| Browse by cover or jump to a letter. | Seek through a song while browsing. |
 
 <details>
-<summary><strong>Explore the library, player and DJ tools</strong></summary>
+<summary><strong>Waveforms, cue points and Studio</strong></summary>
 
-<br>
-
-| | |
+| Cue points | Resonance Studio |
 | :---: | :---: |
-| <a href="docs/screenshots/albums.png"><img src="docs/screenshots/albums.png" alt="Daylight album browser with artwork and collection navigation" width="460"></a> | <a href="docs/screenshots/library.png"><img src="docs/screenshots/library.png" alt="Music library with analysed waveforms and docked player" width="460"></a> |
-| **Album browser** — artwork and collection browsing in Daylight | **Docked player** — playback, waveform controls and metering |
-| <a href="docs/screenshots/set-planner.png"><img src="docs/screenshots/set-planner.png" alt="Set planner with a running order, fixed master tempo and transition guidance" width="460"></a> | <a href="docs/screenshots/set-rehearsal.png"><img src="docs/screenshots/set-rehearsal.png" alt="Full-set rehearsal with fixed master tempo, handover navigation and crossfader" width="460"></a> |
-| **Set planner** — build the order and review each transition | **Full-set rehearsal** — audition consecutive handovers at one master tempo |
-| <a href="docs/screenshots/mix-preview.png"><img src="docs/screenshots/mix-preview.png" alt="Mix compatibility comparing the ending of one track with the opening of another" width="460"></a> | <a href="docs/screenshots/preparation.png"><img src="docs/screenshots/preparation.png" alt="Automatic preparation showing analysis progress and completed tracks" width="460"></a> |
-| **Mix compatibility** — compare tempo, key and suggested handover regions | **Preparation** — automatic analysis progress, status and retry controls |
-| <a href="docs/screenshots/smart-crates.png"><img src="docs/screenshots/smart-crates.png" alt="Smart crates with saved rules and live collection counts" width="460"></a> | <a href="docs/screenshots/converter.png"><img src="docs/screenshots/converter.png" alt="Daylight audio converter with source selection and conversion settings" width="460"></a> |
-| **Smart crates** — collections that follow saved library rules | **Audio converter** — source selection, format settings and conversion jobs |
-| <a href="docs/screenshots/export.png"><img src="docs/screenshots/export.png" alt="DJ hardware USB export wizard with folder-aware track selection" width="460"></a> | <a href="docs/screenshots/network-link.png"><img src="docs/screenshots/network-link.png" alt="DJ hardware Network Link page with whole-library preparation and shared helper setup" width="460"></a> |
-| **USB Export** — select folders and tracks, then prepare a player export | **Network Link** — prepare the whole library for the shared desktop helper |
+| <a href="docs/screenshots/cues.png"><img src="docs/screenshots/cues.png" alt="The Cues panel with a labelled cue snapped to a beat" width="460"></a> | <a href="docs/screenshots/studio.png"><img src="docs/screenshots/studio.png" alt="Resonance Studio with headphones selected, presets and EQ sliders" width="460"></a> |
+| Mark the bass swap on the selected beat. | Compare tone settings for headphones and speakers. |
 
 </details>
 
-Capture instructions and privacy checks are kept with the private source.
+<details>
+<summary><strong>Smart crates, conversion and analysis</strong></summary>
+
+| Smart crates | Converter |
+| :---: | :---: |
+| <a href="docs/screenshots/smart-crates.png"><img src="docs/screenshots/smart-crates.png" alt="Automatic collections grouped by tempo range and genre" width="460"></a> | <a href="docs/screenshots/converter.png"><img src="docs/screenshots/converter.png" alt="Daylight audio converter with one folder selected and output format choices" width="460"></a> |
+| Browse tracks that match a rule. | Review the format and quality before replacing files. |
+
+| Track Analysis | Preparation |
+| :---: | :---: |
+| <a href="docs/screenshots/track-analysis.png"><img src="docs/screenshots/track-analysis.png" alt="Library coverage for BPM, key, waveform, loudness and enhanced measurements" width="460"></a> | <a href="docs/screenshots/preparation.png"><img src="docs/screenshots/preparation.png" alt="Background analysis settings and the queue of prepared tracks" width="460"></a> |
+| See which measurements are available. | Inspect queue status and metadata enrichment. |
+
+</details>
+
+<details>
+<summary><strong>Set planning, rehearsal and export</strong></summary>
+
+| Set Planner | Mix compatibility |
+| :---: | :---: |
+| <a href="docs/screenshots/set-planner.png"><img src="docs/screenshots/set-planner.png" alt="Six-track set with a fixed 140 BPM master and five handovers" width="460"></a> | <a href="docs/screenshots/mix-preview.png"><img src="docs/screenshots/mix-preview.png" alt="Outgoing and incoming waveform sections with a genre warning" width="460"></a> |
+| Build the running order and review each handover. | Check the outro against the next intro. |
+
+| Full-set rehearsal | USB Export |
+| :---: | :---: |
+| <a href="docs/screenshots/set-rehearsal.png"><img src="docs/screenshots/set-rehearsal.png" alt="Full-set rehearsal with five selectable handovers and highlighted transition windows" width="460"></a> | <a href="docs/screenshots/export.png"><img src="docs/screenshots/export.png" alt="USB Export with an example saved playlist, paired laptop and drive selected" width="460"></a> |
+| Review each transition and check sync availability. | Choose a playlist and its destination. |
+
+</details>
+
+<details>
+<summary><strong>USB library inspection and Network Link</strong></summary>
+
+These examples use simulated equipment and a sample USB inventory.
+
+| USB Library Manager | Network Link |
+| :---: | :---: |
+| <a href="docs/screenshots/usb-library.png"><img src="docs/screenshots/usb-library.png" alt="USB Library Manager showing two example playlists and the audio and analysis file checks" width="460"></a> | <a href="docs/screenshots/network-link.png"><img src="docs/screenshots/network-link.png" alt="Network Link showing simulated local and remote DJ equipment" width="460"></a> |
+| Inspect the files referenced by a drive. | See which computer discovered each player. |
+
+</details>
 
 ### Android and iOS
 
-Native development builds captured **21 October 2026** against the same 15-track test library. Android uses a Pixel 9 emulator; iOS uses an iPhone 17 simulator. These show the current apps, whose features and design continue to grow and change.
+The native app screenshots are from **21 October 2026**, using a Pixel 9 emulator and an iPhone 17 simulator. They show an earlier development build.
 
 | Android | iOS |
 | :---: | :---: |
@@ -149,26 +145,17 @@ Native development builds captured **21 October 2026** against the same 15-track
 | <a href="docs/screenshots/mobile/android/player.png"><img src="docs/screenshots/mobile/android/player.png" alt="Android full-screen music player with artwork, waveform, BPM, key and LUFS" width="240"></a> | <a href="docs/screenshots/mobile/ios/player.png"><img src="docs/screenshots/mobile/ios/player.png" alt="iOS full-screen music player with artwork, waveform, BPM, key and LUFS" width="240"></a> |
 | **Android player** | **iOS player** |
 
-Simulator captures do not imply store availability or verification of vehicle, casting, push or USB hardware integrations.
+More native screens are available in the [Android](docs/screenshots/mobile/android) and [iOS](docs/screenshots/mobile/ios) galleries.
 
 ## Architecture
 
-Implementation files are kept in the private source repository until beta testing.
-
-| Area | Technology | Responsibility |
-| --- | --- | --- |
-| `backend/` | ASP.NET Core, EF Core, SignalR | Soulseek networking, API, transfers, library, integrations, auth, and telemetry |
-| `frontend/` | React, Semantic UI, Recharts | Desktop web workspace, library, playback, set planning, administration and analytics |
-| `mobile/` | Expo, React Native | Native companion experience for Android and iOS |
-| `desktop/bridge/` | Go, native launcher and installer tooling | Resonance Bridge desktop app, USB transfer and device integration |
-| `tools/analysis-worker/` | Python, separately installed engines/models | Optional independent enhanced analysis |
-| `tools/usb-export/` | Python | Experimental DJ hardware database and analysis writers |
-| `tools/DatabaseMigration/` | .NET | Explicit PostgreSQL-to-SQLite migration and validation |
-| `extension/` | WebExtensions | Optional browser bridge for synchronising YouTube cookies |
-| `tests/` | xUnit | Backend unit and integration coverage |
-| `docker/` | Docker Compose, Caddy | Portable live development stack and server deployment configuration |
-
-Real-time browser and mobile updates travel over SignalR. SQLite or PostgreSQL stores application state, the library catalogue, transfer history, and analytics data; media remains on storage you control. Logging defaults to database storage, with Disk and Both modes available.
+| Component | Role |
+| --- | --- |
+| ASP.NET Core and SignalR | Serve music, manage the catalogue and transfers, and send live updates to connected clients. |
+| React and React Native | Provide the web workspace and the Android and iOS companion apps. |
+| SQLite or PostgreSQL | Store library records, account data, queue state and history. Audio stays on your storage. |
+| Optional analysis and export workers | Calculate enhanced measurements and prepare player databases. |
+| Resonance Remote | Connect the web app to USB drives and DJ equipment on another computer’s network. |
 
 ## Security and privacy
 
@@ -176,7 +163,7 @@ Resonance is self-hosted: your database, credentials, catalogue, and media remai
 
 ## Project lineage
 
-Resonance is based on slskd and retains its AGPL obligations, attribution, and additional terms. The fork has its own name, visual identity, feature direction, and Soulseek client identifier. The complete terms are in the public [LICENSE](LICENSE).
+Resonance is a modified version of [slskd](https://github.com/slskd/slskd). It is independent of the original project and retains its AGPL obligations, attribution, and additional terms. The fork has its own name, visual identity, feature direction, and Soulseek client identifier. The complete terms are in the public [LICENSE](LICENSE).
 
 Source-level change history and third-party attribution are kept with the private project files.
 
