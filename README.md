@@ -19,7 +19,7 @@
   </p>
 </div>
 
-> **Pre-beta · 14 December 2026**
+> **Pre-beta · 15 December 2026**
 >
 > This repository shares the project overview and screenshots. The source remains private and there is no public download yet.
 
@@ -28,13 +28,22 @@
   <p><em>Checking the beatgrid against kick attacks in the 32-beat view. <a href="#screenshots">Explore the gallery</a></em></p>
 </div>
 
+## What’s new on 15 December
+
+- **USB Export** and **[Remote Link](docs/screenshots/network-link.png)** (formerly Network Link) now accept verified Basic analysis.
+- **[New tracks only](docs/screenshots/preparation.png)** lets you prepare new arrivals while keeping older tracks in the queue for later.
+- **[Library](docs/screenshots/library.png)** adds a Home shortcut and lets you pause or resume playback from the active track.
+- **Live Map** opens with the available peers in view and respects your zoom and position as updates arrive.
+
 ## What Resonance does
 
 Resonance indexes the music folders on your server and streams the same collection to your browser or phone. You can find new music through Soulseek, organise it alongside your existing files and take a playlist from the first listen through to a rehearsed DJ set.
 
 ### Build a music library
 
-Browse by artist, album, folder, genre or year. **Back** retraces your steps through the library, and reopening it restores your view in each browser tab. Resume a paused track from its row or download the original audio from its menu.
+Browse by artist, album, folder, genre or year. **Back** retraces your steps through the library, and reopening it restores your view in each browser tab. Use **Home** to jump to the library overview. Folder, genre and year lists keep your scroll position as analysis results arrive.
+
+Pause or resume the active track from its row without rebuilding the queue, or download the original audio from the track menu. Playing a track uses saved measurements and leaves analysis jobs to you or the background queue. If the waveform is missing, choose **Analyse** in the empty preview. The row border shows activity while existing measurements stay visible. In the dock, **Waveform** sits beside the artwork and playback status appears next to the timer.
 
 Use a **smart crate** for a collection that changes with your library, such as newly added tracks between 135 and 140 BPM. Use a **playlist** when the exact tracks and their order matter. Share a playlist by token link, export it as `.m3u` or download a `.zip`.
 
@@ -44,7 +53,7 @@ Use a **smart crate** for a collection that changes with your library, such as n
 2. **Check the rhythm.** Zoom up to 256× and compare kick attacks with bass, mids and highs. Nudge the grid, tap a tempo, add tempo anchors and audition loops. Undo or redo edits before saving.
 3. **Mark the mix.** Label up to eight cue points on beats or at the playhead. You can also save automatic suggestions as listening bookmarks and include them as USB hot cues.
 
-Newly indexed music can enter the background queue automatically. Track Analysis shows coverage, waiting jobs and failures. The Waveform button and library badges show analysis progress while you browse.
+**Track Analysis** shows coverage, waiting jobs and failures. Under **Overview → Background auto-analysis**, turn scheduling off, select **New tracks only**, then turn scheduling back on. Only tracks first indexed after you selected the option will run. To include the backlog again, clear the option while scheduling is off.
 
 ### Plan and rehearse a set
 
@@ -58,24 +67,29 @@ Arrange tracks in **Set Planner** and choose a master tempo, or start with the f
 
 ### Take a set to DJ equipment
 
+USB Export and Remote Link prefer complete Enhanced results when available. Basic analysis also qualifies when Resonance verifies the full audio decode, a usable beatgrid and all waveform bands. A Basic export can proceed without a detected key, vocal regions or phrase labels. If results are missing or stale, choose **Analyse tracks needed for export**. Check the first beat of any estimated grid before using sync.
+
 | Workflow | How it works |
 | --- | --- |
 | USB Export | Prepare a playlist, smart crate or folder for classic or OneLibrary players. Select a drive on a paired computer. Resonance Remote writes and verifies the files after you confirm. |
 | USB Library Manager | Read an attached drive’s classic database, filter by playlist and check for missing audio or analysis files. On supported Macs, add sets to an existing dual-library drive. |
-| Network Link | Serve prepared tracks directly from the backend on the players’ LAN, or pair a computer running Resonance Remote at another venue. See local and remote equipment in one view. |
+| Remote Link | Serve prepared tracks directly from the backend on the players’ LAN, or pair a computer running Resonance Remote at another venue. See local and remote equipment in one view. |
+
+Open **About Resonance Remote** from the menu bar or system tray to check the installed version. Automatic updates can install while Remote Link is idle. They wait at least five minutes after the last audio read or deck playback report. USB transfers, prepared exports awaiting a write and library sync also delay installation.
 
 **DJ hardware support is experimental.** USB and LINK EXPORT support vary by model. Physical browsing, loading, playback and cue behaviour still need validation. Android’s file copy does not create a DJ database.
 
 ### Find music and manage the server
 
 - Search Soulseek, browse shares, manage transfers and chat in rooms or private conversations. Uploads are grouped by recipient and folder. Interrupted requests can wait for a recipient to reconnect.
+- Use **Live Map** to locate peers. The map shows one world at any panel size, and its controls and peer reports follow the workspace theme.
 - Edit tags, look up metadata, check for duplicates, convert audio and manage `yt-dlp` subscriptions.
 - Manage accounts, roles, sessions and API keys. Monitor transfer queues, analytics and logs. Use SQLite by default or configure PostgreSQL.
 - Connect remote transfer agents, set speed limits and quotas, or integrate webhooks, scripts, Prometheus and Grafana Loki.
 
 ## Screenshots
 
-The web gallery was captured on **14 December 2026** in Midnight and Daylight. It uses selected tracks and their saved waveforms, with example sets, queue data, computers, drives and players. Select any image to see it at full resolution.
+The web gallery was captured on **14–15 December 2026** in Midnight and Daylight. It uses selected tracks and their saved waveforms, with example sets, queue data, computers, drives and players. Select any image to see it at full resolution.
 
 | Albums | Tracks |
 | :---: | :---: |
@@ -103,7 +117,7 @@ The web gallery was captured on **14 December 2026** in Midnight and Daylight. I
 | Track Analysis | Preparation |
 | :---: | :---: |
 | <a href="docs/screenshots/track-analysis.png"><img src="docs/screenshots/track-analysis.png" alt="Library coverage for BPM, key, waveform, loudness and enhanced measurements" width="460"></a> | <a href="docs/screenshots/preparation.png"><img src="docs/screenshots/preparation.png" alt="Background analysis settings and the queue of prepared tracks" width="460"></a> |
-| See which measurements are available. | Inspect queue status and metadata enrichment. |
+| See which measurements are available. | Limit background analysis to new tracks and inspect the queue. |
 
 </details>
 
@@ -123,13 +137,13 @@ The web gallery was captured on **14 December 2026** in Midnight and Daylight. I
 </details>
 
 <details>
-<summary><strong>USB library inspection and Network Link</strong></summary>
+<summary><strong>USB library inspection and Remote Link</strong></summary>
 
 These examples use simulated equipment and a sample USB inventory.
 
-| USB Library Manager | Network Link |
+| USB Library Manager | Remote Link |
 | :---: | :---: |
-| <a href="docs/screenshots/usb-library.png"><img src="docs/screenshots/usb-library.png" alt="USB Library Manager showing two example playlists and the audio and analysis file checks" width="460"></a> | <a href="docs/screenshots/network-link.png"><img src="docs/screenshots/network-link.png" alt="Network Link showing simulated local and remote DJ equipment" width="460"></a> |
+| <a href="docs/screenshots/usb-library.png"><img src="docs/screenshots/usb-library.png" alt="USB Library Manager showing two example playlists and the audio and analysis file checks" width="460"></a> | <a href="docs/screenshots/network-link.png"><img src="docs/screenshots/network-link.png" alt="Remote Link showing simulated local and remote DJ equipment" width="460"></a> |
 | Inspect the files referenced by a drive. | See which computer discovered each player. |
 
 </details>
