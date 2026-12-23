@@ -33,7 +33,7 @@
 
 ### 23 December 2026
 
-- **NetworkLink diagnostics.** The logs now distinguish unsupported browse requests, missing or incomplete replies, and normal empty lists. They include request numbers and timing to help investigate deck issues without recording search text or audio. Verified in development.
+- **NetworkLink compatibility and diagnostics.** Direct LINK now answers an additional OPUS-QUAD connection request and recognises the player’s filter switch without clearing the current browse list. The logs now distinguish unsupported browse requests, missing or incomplete replies, and normal empty lists. They include request numbers and timing to help investigate deck issues without recording search text or audio. Verified in development.
 - **Deck browsing and cover art.** Direct LINK now returns the selected track’s position in the current playlist or sorted list when a player requests it. Quad and streamed library covers now use square thumbnails so widescreen artwork with side bars fills the display. Browsing and covers were verified on an OPUS-QUAD in development.
 - **Standalone Direct LINK.** Resonance now prepares the track catalogue and caches stereo waveforms in the background while decks are off. Once preparation finishes, connecting a player no longer triggers a wait for the initial export. Verified in development.
 - **Web waveforms.** The player now uses a single 3Band view, with zoom, height and beat grid controls still available. The Library’s small previews match the player’s teal bass, orchid mids and mint highs. The colours adjust to light and dark themes. Verified in development.
