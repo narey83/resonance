@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&amp;logoColor=white" alt=".NET 10">
     <img src="https://img.shields.io/badge/React-web-149ECA?logo=react&amp;logoColor=white" alt="React web app">
     <img src="https://img.shields.io/badge/Expo-mobile-000020?logo=expo&amp;logoColor=white" alt="Expo mobile app">
-    <img src="https://img.shields.io/badge/storage-SQLite%20%7C%20PostgreSQL-4169E1" alt="SQLite or PostgreSQL storage">
+    <img src="https://img.shields.io/badge/storage-PostgreSQL-4169E1?logo=postgresql&amp;logoColor=white" alt="PostgreSQL storage">
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-blue.svg" alt="License: AGPL v3"></a>
   </p>
 </div>
@@ -84,7 +84,7 @@ Open **About Resonance Remote** from the menu bar or system tray to check the in
 - Search Soulseek, browse shares, manage transfers and chat in rooms or private conversations. Uploads are grouped by recipient and folder. Interrupted requests can wait for a recipient to reconnect.
 - Use **Live Map** to locate peers. The map shows one world at any panel size, and its controls and peer reports follow the workspace theme.
 - Edit tags, look up metadata, check for duplicates, convert audio and manage `yt-dlp` subscriptions.
-- Manage accounts, roles, sessions and API keys. Monitor transfer queues, analytics and logs. Use SQLite by default or configure PostgreSQL.
+- Manage accounts, roles, sessions and API keys. Monitor transfer queues, analytics and logs. Resonance requires PostgreSQL. The managed Linux release starts and stops its bundled PostgreSQL 18 server automatically, so you don’t need a separate database container.
 - Connect remote transfer agents, set speed limits and quotas, or integrate webhooks, scripts, Prometheus and Grafana Loki.
 
 ## Screenshots
@@ -167,7 +167,7 @@ More native screens are available in the [Android](docs/screenshots/mobile/andro
 | --- | --- |
 | ASP.NET Core and SignalR | Serve music, manage the catalogue and transfers, and send live updates to connected clients. |
 | React and React Native | Provide the web workspace and the Android and iOS companion apps. |
-| SQLite or PostgreSQL | Store library records, account data, queue state and history. Audio stays on your storage. |
+| PostgreSQL | Store library records, account data, queue state and history. Audio stays on your storage. |
 | Optional analysis and export workers | Calculate enhanced measurements and prepare player databases. |
 | Resonance Remote | Connect the web app to USB drives and DJ equipment on another computer’s network. |
 
