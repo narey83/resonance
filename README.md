@@ -34,7 +34,7 @@
 ### 23 December 2026
 
 - **Web waveforms.** The player now uses a single 3Band view, with zoom, height and beat grid controls still available. The Library’s small previews match the player’s teal bass, orchid mids and mint highs. The colours adjust to light and dark themes. Verified in development.
-- **First beat placement.** Basic analysis now checks for repeated kick attacks when sustained bass makes individual beats hard to hear. This helps the Library and USB Export start the grid on the first kick after a quiet intro. Manual grids stay in place. Verified in development.
+- **First beat placement.** Basic analysis checks for repeated kick attacks when sustained bass makes individual beats hard to hear. When a track opens without drums, the Library and USB Export can count back from the first steady kick to keep 16, 32 and 64-beat phrase markers aligned. Manual grids stay in place. Verified in development.
 - **Audio checks before import.** A download can play for six minutes and still contain nothing but silence. Resonance now decodes new Soulseek music and yt-dlp audio before adding it to the library. It checks for decoding errors and near-silence throughout the track, and compares the playing time with the source duration when available.
 - **Mobile chatrooms.** The room list shows the latest available message. Opening a room updates its unread count, and both Back controls return to the same chatroom list.
 - **Library storage.** Resonance now uses PostgreSQL for all server records. The managed Linux version bundles PostgreSQL 18 and runs it with the app. Mobile favourites and play history for device tracks stay in private files on the phone.
