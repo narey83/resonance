@@ -4,6 +4,7 @@
   <p><strong>A self-hosted music library, streaming player and DJ workspace.</strong></p>
   <p>Organise your music, edit beatgrids and cues, and rehearse a set before you play it.</p>
   <p>
+    <a href="#development-updates">Updates</a> ·
     <a href="#what-resonance-does">Features</a> ·
     <a href="#screenshots">Screenshots</a> ·
     <a href="#architecture">Architecture</a> ·
@@ -19,7 +20,7 @@
   </p>
 </div>
 
-> **Pre-beta · 15 December 2026**
+> **Pre-beta · 23 December 2026**
 >
 > This repository shares the project overview and screenshots. The source remains private and there is no public download yet.
 
@@ -28,7 +29,15 @@
   <p><em>Checking the beatgrid against kick attacks in the 32-beat view. <a href="#screenshots">Explore the gallery</a></em></p>
 </div>
 
-## What’s new on 15 December
+## Development updates
+
+### 23 December 2026
+
+- **Audio checks before import.** A download can play for six minutes and still contain nothing but silence. Resonance now decodes new Soulseek music and yt-dlp audio before adding it to the library. It checks for decoding errors and near-silence throughout the track, and compares the playing time with the source duration when available.
+- **Mobile chatrooms.** The room list shows the latest available message. Opening a room updates its unread count, and both Back controls return to the same chatroom list.
+- **Library storage.** Resonance now uses PostgreSQL for all server records. The managed Linux version bundles PostgreSQL 18 and runs it with the app. Mobile favourites and play history for device tracks stay in private files on the phone.
+
+### 15 December 2026
 
 - **USB Export** and **[Remote Link](docs/screenshots/network-link.png)** (formerly Network Link) now accept verified Basic analysis.
 - **[New tracks only](docs/screenshots/preparation.png)** lets you prepare new arrivals while keeping older tracks in the queue for later.
