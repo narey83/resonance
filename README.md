@@ -33,7 +33,7 @@
 
 ### 23 December 2026
 
-- **Web waveforms.** The Library’s small previews now match the player. Teal bass, orchid mids and mint highs appear as distinct layers, with colours that adjust to light and dark themes. In Frequency bands, the Kick lane now draws taller hits with a longer visual decay. Playback and beat timing stay the same. Verified in development.
+- **Web waveforms.** The player now uses a single 3Band view, with zoom, height and beat grid controls still available. The Library’s small previews match the player’s teal bass, orchid mids and mint highs. The colours adjust to light and dark themes. Verified in development.
 - **First beat placement.** Basic analysis now checks for repeated kick attacks when sustained bass makes individual beats hard to hear. This helps the Library and USB Export start the grid on the first kick after a quiet intro. Manual grids stay in place. Verified in development.
 - **Audio checks before import.** A download can play for six minutes and still contain nothing but silence. Resonance now decodes new Soulseek music and yt-dlp audio before adding it to the library. It checks for decoding errors and near-silence throughout the track, and compares the playing time with the source duration when available.
 - **Mobile chatrooms.** The room list shows the latest available message. Opening a room updates its unread count, and both Back controls return to the same chatroom list.
