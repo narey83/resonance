@@ -31,6 +31,10 @@
 
 ## Development updates
 
+### 25 December 2026
+
+- **NetworkLink playback.** Direct LINK can keep serving verified tracks already in the deck catalogue when the export worker is unavailable. Changed or removed tracks still fail validation. Verified in development with concurrent track loads.
+
 ### 23 December 2026
 
 - **NetworkLink compatibility and diagnostics.** Direct LINK now answers an additional OPUS-QUAD connection request and recognises the player’s filter switch without clearing the current browse list. The logs now distinguish unsupported browse requests, missing or incomplete replies, and normal empty lists. They include request numbers and timing to help investigate deck issues without recording search text or audio. Administrators can also request a live catalogue refresh for troubleshooting and check when it finishes. Verified in development.
