@@ -34,6 +34,7 @@
 ### 25 December 2026
 
 - **NetworkLink playback.** Direct LINK can keep serving verified tracks already in the deck catalogue when the export worker is unavailable. Changed or removed tracks still fail validation. Verified in development with concurrent track loads.
+- **NetworkLink browsing.** Artists, albums and folders are available alongside tracks and playlists. Players with limited browse tabs can also reach these views through Playlists. Album tracks follow disc and track order. Verified in development using simulated deck requests.
 
 ### 23 December 2026
 
