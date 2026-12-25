@@ -35,6 +35,7 @@
 
 - **NetworkLink playback.** Direct LINK can keep serving verified tracks already in the deck catalogue when the export worker is unavailable. Changed or removed tracks still fail validation. Verified in development with concurrent track loads.
 - **NetworkLink browsing.** Artists, albums and folders are available alongside tracks and playlists. Players with limited browse tabs can also reach these views through Playlists. Album tracks follow disc and track order. Verified in development using simulated deck requests.
+- **My Settings in Remote Link.** Administrators can create named player profiles, save settings received from an OPUS-QUAD and choose a profile for each unit. Development tests covered profile storage and simulated LINK exchanges. Hardware verification is pending.
 
 ### 23 December 2026
 
