@@ -35,7 +35,7 @@
 
 - **NetworkLink playback.** Direct LINK can keep serving verified tracks already in the deck catalogue when the export worker is unavailable. Changed or removed tracks still fail validation. Verified in development with concurrent track loads.
 - **NetworkLink browsing.** Artists, albums and folders are available alongside tracks and playlists. Players with limited browse tabs can also reach these views through Playlists. Album tracks follow disc and track order. Verified in development using simulated deck requests.
-- **My Settings in Remote Link.** Administrators can listen for new settings sent by a connected OPUS-QUAD, review them and save a named profile. The Quad may send only device settings. Remote Link checks deck readiness before sending player settings and shows which deck is blocking a send. Player-only profiles use the unit’s last device capture for device requests. Development tests covered simulated exchanges. Applying settings on hardware remains unverified.
+- **My Settings in Remote Link.** Administrators can combine device settings received from an OPUS-QUAD with player settings imported from rekordbox USB files. Remote Link checks file integrity, previews editable settings and saves a named profile. It checks deck readiness before sending player settings. Development tests covered file import and simulated LINK exchanges. On-demand player backup and applying settings on hardware remain unverified.
 
 ### 23 December 2026
 
