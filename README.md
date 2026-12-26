@@ -33,6 +33,7 @@
 
 ### 26 December 2026
 
+- **OPUS-QUAD browsing and settings.** The Folders view now takes you straight to each track’s source folder, with parent paths to distinguish duplicate names. My Settings groups live captures by deck and highlights the selected profile.
 - **Wireless deck profiles.** Remote Link can build a profile without a USB drive using the settings a connected OPUS-QUAD reports. The editor labels observed values separately from saved preferences and defaults. Availability depends on deck state and packet format. This development feature captures a partial snapshot.
 
 ### 25 December 2026
