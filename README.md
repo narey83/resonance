@@ -31,6 +31,10 @@
 
 ## Development updates
 
+### 26 December 2026
+
+- **Wireless deck profiles.** Remote Link can build a profile without a USB drive using the settings a connected OPUS-QUAD reports. The editor labels observed values separately from saved preferences and defaults. Availability depends on deck state and packet format. This development feature captures a partial snapshot.
+
 ### 25 December 2026
 
 - **NetworkLink playback.** Direct LINK can keep serving verified tracks already in the deck catalogue when the export worker is unavailable. Changed or removed tracks still fail validation. Verified in development with concurrent track loads.
