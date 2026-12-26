@@ -34,7 +34,7 @@
 ### 26 December 2026
 
 - **Responsiveness during background work.** The development build now shares repeated metadata status checks, pauses background scans briefly when the server is busy and cancels queued work in smaller batches during shutdown. When a browser check fails, diagnostics now report whether the app responded to a separate connection check.
-- **Android Bluetooth queues.** The development build now sends known track lengths and separate artist and album fields for each queued song. We verified the queue data on Android. How it appears depends on the car’s display.
+- **Android Bluetooth playback.** The development build sends known track lengths and separate artist and album fields for each queued song. It also supplies cover images for Now Playing and thumbnails for the current track and up to five upcoming songs. We verified the metadata and images on Android. What appears in the car depends on its Bluetooth support.
 - **OPUS-QUAD browsing and settings.** The Folders view now takes you straight to each track’s source folder, with parent paths to distinguish duplicate names. My Settings groups live captures by deck and highlights the selected profile.
 - **Wireless deck profiles.** Remote Link can build a profile without a USB drive using the settings a connected OPUS-QUAD reports. The editor labels observed values separately from saved preferences and defaults. Availability depends on deck state and packet format. This development feature captures a partial snapshot.
 
