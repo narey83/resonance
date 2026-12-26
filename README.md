@@ -33,6 +33,7 @@
 
 ### 26 December 2026
 
+- **Upload recovery after reconnecting.** The development build checks that the server is responding before resuming queued uploads. If the connection fails, new attempts wait and restart gradually when it recovers. Uploads already in progress can continue.
 - **yt-dlp download history.** The development build records the source subscription separately from the uploader. Downloads groups recovered tracks under their original subscribed channel, even when the replacement came from another uploader. You can sort channels, see completed and skipped track counts, and show only failed jobs.
 - **Room reconnects and Bridge refreshes.** The development build spaces out automatic room joins and skips duplicate roster updates. Bridge now loads track details only for export candidates and saves verification results for reuse after restarts. It still checks the audio before reusing saved results.
 - **Responsiveness during background work.** The development build now shares repeated metadata status checks, pauses background scans briefly when the server is busy and cancels queued work in smaller batches during shutdown. When a browser check fails, diagnostics now report whether the app responded to a separate connection check.
