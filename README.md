@@ -33,7 +33,7 @@
 
 ### 26 December 2026
 
-- **Android waveforms.** The development player now uses the WebUI’s 3Band colours for analysed tracks. Teal shows bass, orchid shows mids and mint shows highs. Tracks with only overall peaks still show a single-colour waveform.
+- **Android waveforms.** The development player now uses the WebUI’s 3Band colours for analysed tracks. Teal shows bass, orchid shows mids and mint shows highs. Tracks with only overall peaks still show a single-colour waveform. Tap the height control between the timestamps to choose Standard, Large or Studio, or drag it vertically for a custom height. The player remembers your choice.
 - **Library home.** The development build puts recently added albums above playlists, browsing shortcuts and analysis status. Wide windows show up to 16 covers in one or two rows, depending on the space above the player. “See all” opens Recently Added directly.
 - **Upload recovery after reconnecting.** The development build checks that the server is responding before resuming queued uploads. If the connection fails, new attempts wait and restart gradually when it recovers. Uploads already in progress can continue.
 - **yt-dlp download history.** The development build records the source subscription separately from the uploader. Downloads groups recovered tracks under their original subscribed channel, even when the replacement came from another uploader. You can sort channels, see completed and skipped track counts, and show only failed jobs.
