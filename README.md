@@ -33,6 +33,7 @@
 
 ### 26 December 2026
 
+- **Library home.** The development build puts recently added albums above playlists, browsing shortcuts and analysis status. Wide windows show up to 16 covers in two rows. “See all” opens Recently Added directly.
 - **Upload recovery after reconnecting.** The development build checks that the server is responding before resuming queued uploads. If the connection fails, new attempts wait and restart gradually when it recovers. Uploads already in progress can continue.
 - **yt-dlp download history.** The development build records the source subscription separately from the uploader. Downloads groups recovered tracks under their original subscribed channel, even when the replacement came from another uploader. You can sort channels, see completed and skipped track counts, and show only failed jobs.
 - **Room reconnects and Bridge refreshes.** The development build spaces out automatic room joins and skips duplicate roster updates. Bridge now loads track details only for export candidates and saves verification results for reuse after restarts. It still checks the audio before reusing saved results.
