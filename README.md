@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 26 December 2026
+- **Search and browsing under load.** The development build batches incoming distributed search messages and skips unused progress notifications. On Linux, it can slow background scans, searches and folder listings when memory or disk waits rise. Active file transfers use a separate path.
 - **Memory use during searches and analysis.** The development build reuses file details across searches and folder listings, caches rhythm data for waveform and export requests, and processes audio in smaller buffers. Background scans can briefly pause before starting more work when memory is tight.
 - **Android Network Link.** In the development app, open **More → Network Link** and tap **Start sharing** to register the phone as a Remote on your server. Sharing continues while you browse the app, switch apps or lock your phone. Tap **Stop sharing** in Network Link or its Android notification when you finish to save battery. Wi-Fi and USB-C use the same pairing. We verified server registration and tested Wi-Fi streaming to a simulated deck with the phone locked. USB-C requires Android to recognise a wired IPv4 network and still needs testing with an OPUS-QUAD.
 
