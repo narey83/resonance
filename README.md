@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 26 December 2026
+- **Android Network Link.** In the development app, open **More → Network Link** and tap **Start sharing** to register the phone as a Remote on your server. Keep this screen open while streaming tracks to decks. Wi-Fi and USB-C use the same pairing. We verified server registration over Wi-Fi and tested the relay with a simulated deck. USB-C requires Android to recognise a wired IPv4 network and still needs testing with an OPUS-QUAD.
 
 - **Android Search.** In the development app, open **More → Soulseek Search** to find music shared by other users. The search buttons in Discover and Library search your own collection. Soulseek Search follows Discover’s theme. Portrait shows sorting and filters in a sheet with a live result count. Landscape puts filters beside the results. Tracks, Peers and Albums use the same filters, including when you expand a peer. Selected files stay selected when you sort, and filtering them out removes them from the selection.
 - **Android Library.** The development app now uses Discover’s styling across Library, artists, albums and playlists. In portrait, artwork and playback controls scroll with the tracks. In landscape, artwork and controls sit beside the track list, with a swipeable album shelf on artist pages. Playlist reordering and removal are under Edit. Cover grids now fit around screen cutouts, and long menus scroll on short screens.
