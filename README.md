@@ -33,6 +33,7 @@
 
 ### 26 December 2026
 
+- **Android waveform editor.** In the development app, tap Edit beside Beat grid and turn the phone sideways to place beat one, shift the grid in 1 or 10 ms steps, and set up to eight cue points. You can undo changes before saving to Resonance.
 - **Android beat grid.** The development player shows beat ticks and optional 16, 32 or 64-beat markers on analysed waveforms. The grid follows the waveform as you zoom and scroll. The app remembers your selection.
 - **Android waveforms.** The development player now uses the WebUI’s 3Band colours for analysed tracks. Teal shows bass, orchid shows mids and mint shows highs. Tracks with only overall peaks still show a single-colour waveform. Tap the height control between the timestamps to choose Standard, Large or Studio, or drag it vertically for a custom height. The player remembers your choice. Zoom from 16× to 256× to follow the playhead. Dragging holds the view steady while you seek. Tap the zoom value to return to the full track.
 - **Library home.** The development build puts recently added albums above playlists, browsing shortcuts and analysis status. Wide windows show up to 16 covers in one or two rows, depending on the space above the player. “See all” opens Recently Added directly.
