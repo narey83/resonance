@@ -33,6 +33,7 @@
 
 ### 26 December 2026
 
+- **yt-dlp download history.** In the development build, Downloads groups manual and automatic jobs by channel. Expand a channel to review its history and see which jobs failed.
 - **Room reconnects and Bridge refreshes.** The development build spaces out automatic room joins and skips duplicate roster updates. Bridge now loads track details only for export candidates and saves verification results for reuse after restarts. It still checks the audio before reusing saved results.
 - **Responsiveness during background work.** The development build now shares repeated metadata status checks, pauses background scans briefly when the server is busy and cancels queued work in smaller batches during shutdown. When a browser check fails, diagnostics now report whether the app responded to a separate connection check.
 - **Android Bluetooth playback.** The development build sends known track lengths and separate artist and album fields for each queued song. It also supplies cover images for Now Playing and thumbnails for the current track and up to five upcoming songs. We verified the metadata and images on Android. What appears in the car depends on its Bluetooth support.
