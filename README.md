@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 27 December 2026
+- **Soulseek upload limits.** The development build removes the default 500-file queue limit per recipient. Leave **Queued files per user** blank for unlimited requests. Limits you set for individual users or groups still apply. Upload slots, retries and expiry rules are unchanged.
 - **Automatic USB-C sharing on Android.** The development app can open Network Link and start sharing when you connect an OPUS-QUAD. Choose Resonance for USB LAN and select Always open to remember it. We verified automatic startup on a Pixel and saw **Resonance Mobile Link** on the deck with the deck’s Wi-Fi off. Keep the phone online for the server. Playback over USB-C still needs testing.
 - **Distinct DJ player sources.** The development server and Resonance Remote 0.3.53 now identify their libraries as **Resonance Direct Link** and **Resonance Remote Link**. Players using the short device name may show **Resonance Direct** or **Resonance Remote**.
 - **Faster Network Link startup.** The development server can restore previously checked tracks while the upload queue loads. It checks library membership and analysis, verifies audio before playback and continues the full library check in the background.
