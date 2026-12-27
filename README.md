@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 27 December 2026
+- **Playback protection.** While music is playing or buffering in the development web player, supported browsers ask before you reload, leave the site or close the tab. Cancel to keep listening. Browsing within Resonance, pausing playback and casting to another device won’t trigger this warning.
 - **Web player waveform.** In the development build, the Waveform button slides the panel up and down above the playback controls. A moving border shows when a saved waveform is loading. With reduced motion enabled, the panel opens instantly and the border stays still.
 - **Bridge library refreshes.** The development build reuses the list of eligible tracks when library paths and candidates are unchanged. It still checks current track details and export readiness. Background refreshes can pause briefly when the host is busy, and simultaneous monitoring requests share a short-lived snapshot.
 - **Uploads and playback under load.** The development build saves unrelated uploads independently and reserves database capacity for finishing transfers. Simultaneous requests for the same cover or seekable MP3 now share preparation work. Cover thumbnails can be served before the cache finishes saving them.
