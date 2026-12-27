@@ -32,6 +32,8 @@
 ## Development updates
 
 ### 27 December 2026
+- **Large downloads.** In the development build, files waiting for their turn appear in the queue immediately, so you can cancel them before they start. If a peer repeatedly refuses requests, Resonance waits longer between retries and asks for fewer files at a time.
+- **Transfer reports.** When a transfer resumes, the development build counts only the bytes sent or received since it restarted. Searching or sorting the user list reuses the same totals, so you can compare users without recalculating each page.
 - **Fairer upload recovery.** When several people reconnect, the development build takes turns resuming their queued uploads. That gives a single request a turn even when another person has thousands of files queued. If you remove a pending upload during cleanup, Resonance skips it when resuming the queue.
 - **Transfer statistics.** In the web development build, open Statistics to see active and waiting counts alongside the live speed for uploads and downloads. The Uploads row also shows how many queued transfers are waiting for offline peers. Select either row to open its queue.
 - **Android navigation and chat.** The Android development build puts Transfers under More, below Browse shares. The bottom bar now has three wider buttons for Discover, Library and More. Tap the left unread count on the chat button to open Private or the right count to open Chatrooms.
