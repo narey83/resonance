@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 27 December 2026
+- **Private chat replies.** In the web development build, pressing Enter shows your reply straight away with a “Sending…” label. Pressing Enter again while it’s sending won’t send another copy. You can keep typing, and if the send can’t be confirmed, you can check the conversation and restore the original draft.
 - **Player artwork.** The web development build now restores the current track’s cover after a server restart. If the image fails to load, the player retries when the server reconnects. The cover can update without restarting playback or changing the queue.
 - **Peer profiles.** The web and Android development builds can show a cached avatar while checking for updates. If a peer does not respond, lists can show initials and upload slots can show as unavailable. Background checks run two at a time and back off after failures. Opening a profile still gets priority, and a cached picture never supplies an old queue length.
 - **Linux restarts.** In the tested development setup, PostgreSQL stays online during routine app restarts. Updates reuse unchanged files and wait for disk pressure to ease before stopping the app. Startup checks run together, and the web interface can return sooner once two browser checks pass. We verified that the pending upload queue survived the change.
