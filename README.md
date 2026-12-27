@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 27 December 2026
+- **Recently Added.** In the web development build, tracks without an album tag now appear individually, even when they share a folder. Select a track to play it, or open a tagged album to browse its songs. Icons on the artwork distinguish tracks, albums, artists, folders and playlists.
 - **Private chat replies.** In the web development build, pressing Enter shows your reply straight away with a “Sending…” label. Pressing Enter again while it’s sending won’t send another copy. You can keep typing, and if the send can’t be confirmed, you can check the conversation and restore the original draft.
 - **Player artwork.** The web development build now restores the current track’s cover after a server restart. If the image fails to load, the player retries when the server reconnects. The cover can update without restarting playback or changing the queue.
 - **Peer profiles.** The web and Android development builds can show a cached avatar while checking for updates. If a peer does not respond, lists can show initials and upload slots can show as unavailable. Background checks run two at a time and back off after failures. Opening a profile still gets priority, and a cached picture never supplies an old queue length.
