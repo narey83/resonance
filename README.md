@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 27 December 2026
+- **System resources and database activity.** In the Linux development build, Overview → Resources shows CPU and memory use for the backend, bundled PostgreSQL and web frontend. Read and write charts show how much data the PostgreSQL server handles each second. You can also check row changes, commits, rollbacks, cache hits and open connections for the Resonance database.
 - **Large downloads.** In the development build, files waiting for their turn appear in the queue immediately, so you can cancel them before they start. If a peer repeatedly refuses requests, Resonance waits longer between retries and asks for fewer files at a time.
 - **Transfer reports.** When a transfer resumes, the development build counts only the bytes sent or received since it restarted. Searching or sorting the user list reuses the same totals, so you can compare users without recalculating each page.
 - **Fairer upload recovery.** When several people reconnect, the development build takes turns resuming their queued uploads. That gives a single request a turn even when another person has thousands of files queued. If you remove a pending upload during cleanup, Resonance skips it when resuming the queue.
