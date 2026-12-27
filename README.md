@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 27 December 2026
+- **Studio playback.** The web development build now plays audio directly until Studio produces sound. If Studio goes silent during playback, the player retries once. If that fails, it shows “Direct” and keeps playing without effects. Your saved preset stays in place.
 - **Recently Added.** In the web development build, tracks without an album tag now appear individually, even when they share a folder. Select a track to play it, or open a tagged album to browse its songs. Icons on the artwork distinguish tracks, albums, artists, folders and playlists.
 - **Private chat replies.** In the web development build, pressing Enter shows your reply straight away with a “Sending…” label. Pressing Enter again while it’s sending won’t send another copy. You can keep typing, and if the send can’t be confirmed, you can check the conversation and restore the original draft.
 - **Player artwork.** The web development build now restores the current track’s cover after a server restart. If the image fails to load, the player retries when the server reconnects. The cover can update without restarting playback or changing the queue.
