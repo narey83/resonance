@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 27 December 2026
+- **Automatic yt-dlp retries.** The development build now retries temporary failures that happen before a job finds any tracks. It reuses the original job, waits longer between attempts and remembers the schedule across restarts. Downloads shows the next retry time. You can adjust the first delay or turn off automatic retries in the yt-dlp settings.
 - **Background work under memory pressure.** The development build can briefly defer automatic library scans, catalogue refreshes and artwork cache writes when the host is under pressure. Active uploads, playback and export transfers stay outside these new delays. Allocation stack tracing now runs only when requested, for a limited time.
 - **Duplicate checks across YouTube channels.** With **Skip Already Downloaded** enabled, the development build checks new yt-dlp tracks from 30 seconds to 20 minutes against earlier downloads by artist, title and duration. A different video still downloads for comparison. Resonance skips adding a second copy only when the audio fingerprint and waveform match. It keeps differently labelled versions and uncertain matches, and leaves existing files alone.
 - **Playback protection.** While music is playing or buffering in the development web player, supported browsers ask before you reload, leave the site or close the tab. Cancel to keep listening. Browsing within Resonance, pausing playback and casting to another device won’t trigger this warning.
