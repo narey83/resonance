@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 27 December 2026
+- **Track analysis icons.** In the web and Android development builds, look for a mint waveform for Basic analysis or gold sparkles for Enhanced. Icons appear on track artwork and beside titles in the web Library’s Tracks table. Tracks with incomplete analysis stay unmarked, so you can tell which copy of a song is ready before opening it.
 - **Network music drives.** An optional Linux helper in development keeps an SMB music drive awake while Resonance runs. This can shorten the wait for playback after a break, including when casting. It uses small, read-only requests and can increase power use.
 - **Google Cast on Android.** In the development build, you can cast to your last speaker with one tap on its name in the player. Hold the button to choose another device. The picker also opens if Android can’t find the saved speaker. **Choose audio output** works again, and **More → Google Cast** lets you connect before choosing a track or stop casting. Resonance prepares the selected track while connecting, reuses the player’s cover artwork and shows when it’s connecting, loading or buffering.
 - **Background writes and translation limits.** In the development build, log files flush one at a time on a dedicated thread. Under disk pressure, the database groups identical search and upload messages. Upload progress checkpoints yield to waiting completion saves. If the translation provider reports an exhausted quota, Resonance waits a minute before trying again and can still serve cached translations.
