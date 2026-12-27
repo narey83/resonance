@@ -32,7 +32,7 @@
 ## Development updates
 
 ### 27 December 2026
-- **Android navigation and chat.** The Android development build puts Transfers under More, below Browse shares. The bottom bar now has three wider buttons for Discover, Library and More. The chat button shows unread private messages on the left and unread chatroom messages on the right.
+- **Android navigation and chat.** The Android development build puts Transfers under More, below Browse shares. The bottom bar now has three wider buttons for Discover, Library and More. Tap the left unread count on the chat button to open Private or the right count to open Chatrooms.
 - **Disk activity during uploads.** The development build saves the latest upload progress less often when the system is busy and reserves capacity for completed transfers. It also buffers file logs and skips unchanged preferences. Live progress updates continue between saves.
 - **Studio playback.** The web development build now plays audio directly until Studio produces sound. If Studio goes silent during playback, the player retries once. If that fails, it shows “Direct” and keeps playing without effects. Your saved preset stays in place.
 - **Recently Added.** In the web development build, tracks without an album tag now appear individually, even when they share a folder. Select a track to play it, or open a tagged album to browse its songs. Icons on the artwork distinguish tracks, albums, artists, folders and playlists.
