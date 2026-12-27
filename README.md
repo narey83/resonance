@@ -32,7 +32,7 @@
 ## Development updates
 
 ### 27 December 2026
-- **Album grouping.** In the development build, the web library and Network Link now group tracks with the same album title in the same folder, even when album artist tags differ or are missing. Same-named albums in separate folders stay separate. Original tags are unchanged.
+- **Album grouping.** In the development build, the web library and Network Link now group tracks with the same album title in the same folder, even when album artist tags differ or are missing. Same-named albums in separate folders stay separate. When a track has no album tag, its folder name appears as the album in both the web library and deck menus. Original tags are unchanged.
 - **Upload lists and USB exports.** The development build shares simultaneous requests for the same upload list and lets monitoring check active transfers without loading the queue. USB exports can reuse recently verified fingerprints when the file identity and timestamps still match. Background verification slows down when playback is waiting or the host is under pressure.
 
 ### 26 December 2026
