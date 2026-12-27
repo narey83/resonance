@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 27 December 2026
+- **Faster Network Link startup.** The development server can restore previously checked tracks while the upload queue loads. It checks library membership and analysis, verifies audio before playback and continues the full library check in the background.
 - **Soulseek upload queue.** The development build now resumes older requests when a new upload to the same peer succeeds, even if the peer still appears offline. If Resonance misses an online notification, it checks again every minute and respects existing retry timers. Expired requests stay expired.
 - **Automatic USB-C sharing in Resonance Remote.** The 0.3.52 desktop development build can start sharing with a compatible LINK EXPORT player without opening the web app. Leave Remote paired and running with automatic sharing enabled. It waits for a recognised Pioneer DJ or AlphaTheta USB network adapter with an IPv4 address and defers switching during playback. To wait for USB only, launch Remote with `--usb-link-only`. Manual setup remains available under **Network Link → Remote Link → Set up USB-C** with sharing stopped. Physical player testing is still pending.
 - **Transfer lists.** The development build now restores saved peer IP addresses in Uploads and Downloads after a restart. You no longer have to wait for a new transfer with that peer.
