@@ -31,6 +31,9 @@
 
 ## Development updates
 
+### 27 December 2026
+- **Upload lists and USB exports.** The development build shares simultaneous requests for the same upload list and lets monitoring check active transfers without loading the queue. USB exports can reuse recently verified fingerprints when the file identity and timestamps still match. Background verification slows down when playback is waiting or the host is under pressure.
+
 ### 26 December 2026
 - **Network Link in the web app.** In the development build, **Direct Link** shows decks on the server’s network. **Remote Link** shows paired phones and computers and their decks. In **Music Library**, select a folder, album, artist, track or playlist count to browse the same menus Resonance serves to the decks. Open a track to see its details without starting playback.
 - **Search and browsing under load.** The development build batches incoming distributed search messages and skips unused progress notifications. On Linux, it can slow background scans, searches and folder listings when memory or disk waits rise. Active file transfers use a separate path.
