@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 27 December 2026
+- **Separate DJ Link device numbers.** Development builds now announce one fixed number per source so the links no longer claim each other’s numbers. Direct Link (17), Mobile Link (18) and Remote Link (41, Resonance Remote 0.3.54) appeared together in the OPUS-QUAD SOURCE list on the same Wi-Fi network. With the phone connected over USB-C and the deck on Wi-Fi, only Direct and Remote appeared.
 - **Soulseek upload views.** In the development web app, **Waiting** counts people queued for an upload slot. **Offline** and **Retrying** each have their own view and count. Opening a person’s uploads and going back keeps the view you selected.
 - **Soulseek upload limits.** The development build removes the default 500-file queue limit per recipient. Leave **Queued files per user** blank for unlimited requests. Limits you set for individual users or groups still apply. Upload slots, retries and expiry rules are unchanged.
 - **Automatic USB-C sharing on Android.** The development app can open Network Link and start sharing when you connect an OPUS-QUAD. Choose Resonance for USB LAN and select Always open to remember it. We verified automatic startup on a Pixel and saw **Resonance Mobile Link** on the deck with the deck’s Wi-Fi off. Keep the phone online for the server. Playback over USB-C still needs testing.
