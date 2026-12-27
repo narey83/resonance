@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 27 December 2026
+- **Duplicate checks across YouTube channels.** With **Skip Already Downloaded** enabled, the development build checks new yt-dlp tracks from 30 seconds to 20 minutes against earlier downloads by artist, title and duration. A different video still downloads for comparison. Resonance skips adding a second copy only when the audio fingerprint and waveform match. It keeps differently labelled versions and uncertain matches, and leaves existing files alone.
 - **Playback protection.** While music is playing or buffering in the development web player, supported browsers ask before you reload, leave the site or close the tab. Cancel to keep listening. Browsing within Resonance, pausing playback and casting to another device won’t trigger this warning.
 - **Web player waveform.** In the development build, the Waveform button slides the panel up and down above the playback controls. A moving border shows when a saved waveform is loading. With reduced motion enabled, the panel opens instantly and the border stays still.
 - **Bridge library refreshes.** The development build reuses the list of eligible tracks when library paths and candidates are unchanged. It still checks current track details and export readiness. Background refreshes can pause briefly when the host is busy, and simultaneous monitoring requests share a short-lived snapshot.
