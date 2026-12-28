@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 28 December 2026
+- **Library selection on the web.** In the development build, you can tick tracks beside Play in search results and other Library track tables. Shift-click selects a range, and the header checkbox selects all loaded tracks that match your filters. Use the action bar to queue tracks, add them to a playlist, edit tags, start analysis or export. Bulk deletion asks for confirmation before removing files from disk.
 - **Build storage.** The Linux development scripts for packaging and testing the server now check temporary storage before starting. They warn at 75% usage and block new builds at 90%. Each .NET test or publish command runs with a private temporary directory that the scripts remove on exit.
 - **Web availability.** The Linux development setup now gives the browser health check its own temporary directory. This prevents HTTP 503 errors when builds use up the account’s temporary storage quota and the web app is otherwise healthy.
 
