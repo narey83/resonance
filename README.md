@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 28 December 2026
+- **Build storage.** The Linux development scripts for packaging and testing the server now check temporary storage before starting. They warn at 75% usage and block new builds at 90%. Each .NET test or publish command runs with a private temporary directory that the scripts remove on exit.
 - **Web availability.** The Linux development setup now gives the browser health check its own temporary directory. This prevents HTTP 503 errors when builds use up the account’s temporary storage quota and the web app is otherwise healthy.
 
 ### 27 December 2026
