@@ -31,6 +31,9 @@
 
 ## Development updates
 
+### 28 December 2026
+- **Web availability.** The Linux development setup now gives the browser health check its own temporary directory. This prevents HTTP 503 errors when builds use up the account’s temporary storage quota and the web app is otherwise healthy.
+
 ### 27 December 2026
 - **Track analysis icons.** In the web and Android development builds, look for a mint waveform for Basic analysis or gold sparkles for Enhanced. Icons appear on track artwork and beside titles in the web Library’s Tracks table. Tracks with incomplete analysis stay unmarked, so you can tell which copy of a song is ready before opening it.
 - **Network music drives.** An optional Linux helper in development keeps an SMB music drive awake while Resonance runs. This can shorten the wait for playback after a break, including when casting. It uses small, read-only requests and can increase power use.
