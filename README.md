@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 29 December 2026
+- **Queued uploads stay available.** The development backend now keeps queued uploads by default, even when a recipient stays offline. After repeated cancellations, Resonance retries one file at a time when the recipient is online. If three retries fail, the queue waits for a new request. When a peer disconnects, Resonance can send the queue position over an existing replacement connection without queuing the file twice.
 - **More reliable Soulseek searches and connections.** The development backend paces bursts of incoming searches and handles slow peer lookups separately. When an older connection attempt fails or a disconnect arrives late, Resonance keeps the newer connection to that peer available.
 - **Clearer upload status and safer retries.** The web and mobile development builds distinguish uploads that are sending, connecting, stalled or waiting for an unreachable peer. A stalled transfer releases its slot after three minutes without progress and keeps its original request for retry. Upload wait times now start at the original request, and invalid resume offsets no longer produce negative speeds in reports.
 - **More accurate share lists.** The development backend refreshes the list peers browse after removals, folder renames and tag edits. It also keeps the file count reported to Soulseek in sync.
