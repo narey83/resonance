@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 29 December 2026
+- **See when a YouTube subscription is saved.** In the web development build, Search and Downloads show **Subscribed** beside the channel or playlist, along with any saved length limits. Pauses and failed checks appear in the same place. Subscribing covers new uploads. **Download all** checks the existing collection.
 - **Check your library before downloading from YouTube.** With **Skip Already Downloaded** enabled, the development build checks indexed music from any source before fetching audio. It looks for a matching YouTube link or compares filenames and tags with the upload title and duration. It checks that the file is still present and unchanged. Different lengths and uncertain matches can still download.
 - **Private staging for multi-step builds.** The Linux development tools can now keep source copies on disk between build steps. Android Link native builds and stall monitor tests use private temporary folders automatically when the launcher is available. The storage check also warns about possible build folders in shared temporary space.
 
