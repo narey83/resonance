@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 29 December 2026
+- **More reliable Soulseek searches and connections.** The development backend paces bursts of incoming searches and handles slow peer lookups separately. When an older connection attempt fails or a disconnect arrives late, Resonance keeps the newer connection to that peer available.
 - **Clearer upload status and safer retries.** The web and mobile development builds distinguish uploads that are sending, connecting, stalled or waiting for an unreachable peer. A stalled transfer releases its slot after three minutes without progress and keeps its original request for retry. Upload wait times now start at the original request, and invalid resume offsets no longer produce negative speeds in reports.
 - **More accurate share lists.** The development backend refreshes the list peers browse after removals, folder renames and tag edits. It also keeps the file count reported to Soulseek in sync.
 - **Search the whole Library from a track.** In the web development build, click a title, artist or album in the player, queue, track list or Track Inspector to find matches across folders and releases. Use Back to return to your previous view. Searching from **Now Playing** or **Up Next** keeps playback and queue order unchanged. Use the Play button beside a queued track to jump to it. In track lists, the **Info** button next to Play opens Track Inspector. Clicking elsewhere on the row no longer opens the panel.
