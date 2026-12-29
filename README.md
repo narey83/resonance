@@ -31,6 +31,9 @@
 
 ## Development updates
 
+### 29 December 2026
+- **Private staging for multi-step builds.** The Linux development tools can now keep source copies on disk between build steps. Android Link native builds and stall monitor tests use private temporary folders automatically when the launcher is available. The storage check also warns about possible build folders in shared temporary space.
+
 ### 28 December 2026
 - **Follow the playhead while editing.** The web and Android development builds keep the playhead in view by default across all waveform editing tools. Turn **Follow** off to hold a section in place while the track plays. Turn it back on to jump straight to the current playback position. Each editor remembers your choice.
 - **Uploads pause after repeated cancellations.** In the development build, five consecutive cancellations before any data is sent pause uploads to that person. Their queued files keep their usual expiry dates. A new file request or a repeat request for a queued file resumes uploads, starting with the requested file. The web upload queue lists these recipients under **Paused**. Connection timeouts still retry automatically. Administrators can search the upload logs to see which file request lifted a pause and how the first transfer attempt ended.
