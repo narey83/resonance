@@ -33,7 +33,7 @@
 
 ### 30 December 2026
 - **Uploads can resume while a recipient is Away.** The development backend now gives connected Soulseek users marked Away the same limited retries as Online users. If a recipient declines an automatic retry, Resonance keeps the file queued. Offline recipients still wait for reconnection.
-- **Jump by beats in the player.** In the web and mobile development versions, the waveform’s Seek menu lets you jump back or forward by 4, 8, 16, 32 or 64 beats. Jumps follow the track’s beat grid, including saved edits. You can still drag freely or choose five-second jumps. The web player remembers your choice across tracks and page reloads. Tracks without a usable grid temporarily use five-second jumps.
+- **Jump by beats in the player.** In the web and mobile development versions, the waveform’s Seek menu lets you jump back or forward by 4, 8, 16, 32 or 64 beats. Jumps follow the track’s beat grid, including saved edits. Click or tap the waveform to snap to the nearest multiple of your selected interval. Dragging stays free, and choosing five-second jumps turns snapping off. The web player remembers your choice across tracks and page reloads. Tracks without a usable grid temporarily use five-second jumps.
 
 ### 29 December 2026
 - **Queued uploads stay available.** The development backend now keeps queued uploads by default, even when a recipient stays offline. After repeated cancellations, Resonance retries one file at a time when the recipient is online. If three retries fail, the queue waits for a new request. When a peer disconnects, Resonance can send the queue position over an existing replacement connection without queuing the file twice.
