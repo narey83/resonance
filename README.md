@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 30 December 2026
+- **Record labels and catalogue numbers.** In the development version, YT-DLP moves recognised bracketed labels and catalogue codes out of track titles and into separate tags. Existing album names and remix credits are preserved. You can search the library by label or catalogue number and click either field in the web track inspector.
 - **Soulseek upload and search recovery.** The development backend gives a partially sent file one chance to resume before moving on to another upload for the same person. Searches can share a peer address lookup and retry it once if it times out. A configured share rename can also keep old requests working when the rest of the path still matches a public local file.
 - **More reliable Soulseek queue replies.** The development backend fixes a timing issue that could disconnect a peer when Resonance received a request while sending a queue position. Active connections stay open during these overlapping messages, and idle connections still time out.
 - **Uploads can resume while a recipient is Away.** The development backend now gives connected Soulseek users marked Away the same limited retries as Online users. If a recipient declines an automatic retry, Resonance keeps the file queued. Offline recipients still wait for reconnection.
