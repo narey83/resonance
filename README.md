@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 30 December 2026
+- **More reliable Soulseek queue replies.** The development backend fixes a timing issue that could disconnect a peer when Resonance received a request while sending a queue position. Active connections stay open during these overlapping messages, and idle connections still time out.
 - **Uploads can resume while a recipient is Away.** The development backend now gives connected Soulseek users marked Away the same limited retries as Online users. If a recipient declines an automatic retry, Resonance keeps the file queued. Offline recipients still wait for reconnection.
 - **Jump by beats in the player.** In the web and mobile development versions, the waveform’s Seek menu lets you jump back or forward by 4, 8, 16, 32 or 64 beats. Jumps follow the track’s beat grid, including saved edits. Click or tap the waveform to snap to the nearest multiple of your selected interval. Dragging stays free, and choosing five-second jumps turns snapping off. The web player remembers your choice across tracks and page reloads. Tracks without a usable grid temporarily use five-second jumps.
 
