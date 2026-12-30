@@ -32,6 +32,7 @@
 ## Development updates
 
 ### 30 December 2026
+- **Library with an expanded waveform.** In the development web app, Browse shortcuts and Library readiness details now use the extra width on wide screens. You can see them alongside Recently Added without shrinking the player.
 - **Mobile waveform editor.** In the development app, **Playhead** moves playback by 10 ms and **Shift grid** moves beats and linked cues without seeking. Choose resolution, grid spacing and waveform height directly. Cue pads show their times, and the **Hot Cues** tab identifies shared Network Link edits that save immediately.
 - **YT-DLP download history.** In the development web app, every folder now has the same header and one continuous track list, newest downloads first. Use **⋯** on a row to rerun or remove a job. Collection actions are labelled, and removing a whole collection from history requires confirmation. Downloads and Subscriptions show saved durations for individual uploads. For a skipped duplicate with no recorded time, Resonance uses a completed copy with the same video ID.
 - **Last.fm access.** In the development version, Resonance pauses requests for up to 24 hours when Last.fm reports that the key owner needs Pro access. Other providers continue working, and a replacement key can be used immediately. Metadata Retrieval settings explain error 33.
