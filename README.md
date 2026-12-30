@@ -31,6 +31,9 @@
 
 ## Development updates
 
+### 30 December 2026
+- **Jump by beats in the player.** In the web and mobile development versions, the waveform’s Seek menu lets you jump back or forward by 4, 8, 16, 32 or 64 beats. Jumps follow the track’s beat grid, including saved edits. You can still drag freely or choose five-second jumps. Tracks without a usable grid use five seconds.
+
 ### 29 December 2026
 - **Queued uploads stay available.** The development backend now keeps queued uploads by default, even when a recipient stays offline. After repeated cancellations, Resonance retries one file at a time when the recipient is online. If three retries fail, the queue waits for a new request. When a peer disconnects, Resonance can send the queue position over an existing replacement connection without queuing the file twice.
 - **More reliable Soulseek searches and connections.** The development backend paces bursts of incoming searches and handles slow peer lookups separately. When an older connection attempt fails or a disconnect arrives late, Resonance keeps the newer connection to that peer available.
