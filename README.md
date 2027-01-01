@@ -31,6 +31,9 @@
 
 ## Development updates
 
+### 1 January 2027
+- **Fine-tune beat grids by ear.** In the web and Android development builds, open Detector in the waveform editor when the beats stay slightly early or late. Choose Kick, Bass or Full mix, adjust the search range and sensitivity, then check the suggested shift with Grid click. You can move the grid in 1 ms steps without changing the tempo. Network Link and new USB exports now use the saved grid even when Enhanced analysis is available.
+
 ### 30 December 2026
 - **Recently Added groups tracks by album again.** In the development build, individual tracks no longer crowd older albums off the shelf. Adding a track brings its whole album to the front, including songs already in your library. A track with a missing album tag can join a release when its folder, artist and catalogue number identify one album. Unmatched tracks remain in Tracks and Folders. Your files and tags stay unchanged.
 - **Faster Share visitors.** The development web app starts loading the first page when you hover over or focus the sidebar link. The server can now look up full share-list requests and individual browse histories with fewer database reads.
