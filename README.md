@@ -31,6 +31,9 @@
 
 ## Development updates
 
+### 2 January 2027
+- **Web Mixer removed.** The development build no longer includes the two-deck Mixer or the Open in Mixer playlist shortcut. Old Mixer links now open Overview. Saved playlists, beat grids and the Library’s harmonic queue are unchanged.
+
 ### 1 January 2027
 - **Two-deck mixer on the web.** In the development build, open Music → Mixer and load two analysed tracks. Choose a marker on each waveform and use Sync start for manual mixing, or let Auto Mix fade between decks over 16, 32 or 64 beats. Auto Mix can swap the bass halfway through the fade, right on the selected markers. Add a filter sweep, an EQ blend or both, or choose a volume-only crossfade. Change the BPM during playback and both decks switch together on a beat, even during a fade. Master Tempo is on by default to keep pitch steady. Each deck has a three-band EQ and a filter that sweeps from low-pass through open to high-pass. You can take over the crossfader at any time and keep your manual EQ and filter settings. Mix in Key highlights and filters tracks using either deck’s key, its relative major or minor, and neighbouring Camelot keys. Saved grids stay unchanged.
 - **Playlist Auto Mix.** In the development build, open a saved playlist in Mixer or choose the player queue or all analysed tracks. Auto Mix checks unplayed tracks for compatible keys, then loads the one closest to the current BPM onto the free deck. Ties follow playlist order. Use Mix next to bring the transition forward to the next suitable marker. When no compatible tracks remain, the current track plays out. Saved playlists stay unchanged.
