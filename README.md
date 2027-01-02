@@ -2,7 +2,7 @@
   <img src="frontend/public/favicon.svg" width="96" height="96" alt="Resonance logo">
   <h1>Resonance</h1>
   <p><strong>A self-hosted music library, streaming player and DJ workspace.</strong></p>
-  <p>Organise your music, edit beatgrids and cues, and rehearse a set before you play it.</p>
+  <p>Organise your music, edit beatgrids and cues, and plan your next set.</p>
   <p>
     <a href="#development-updates">Updates</a> ·
     <a href="#what-resonance-does">Features</a> ·
@@ -32,7 +32,7 @@
 ## Development updates
 
 ### 2 January 2027
-- **Web Mixer and Library Auto Mix removed.** The development build no longer includes the two-deck Mixer or the “Open in Mixer” playlist shortcut. The Library track menu no longer offers “Start Auto Mix from here”. Old Mixer links open Overview. Play Next, Add to Queue and Shuffle remain available. Saved playlists and beat grids are unchanged.
+- **Web Mixer and mixing previews removed.** The development build no longer includes the two-deck Mixer, “Open in Mixer”, Library Auto Mix or “Compare mix”. The crossfader, automatic handover and Set Planner rehearsal controls have also been removed. Set Planner still shows timing, tempo and key guidance. Old Mixer links open Overview. Play Next, Add to Queue and Shuffle remain available. Saved playlists, sets and beat grids are unchanged.
 
 ### 1 January 2027
 - **Two-deck mixer on the web.** In the development build, open Music → Mixer and load two analysed tracks. Choose a marker on each waveform and use Sync start for manual mixing, or let Auto Mix fade between decks over 16, 32 or 64 beats. Auto Mix can swap the bass halfway through the fade, right on the selected markers. Add a filter sweep, an EQ blend or both, or choose a volume-only crossfade. Change the BPM during playback and both decks switch together on a beat, even during a fade. Master Tempo is on by default to keep pitch steady. Each deck has a three-band EQ and a filter that sweeps from low-pass through open to high-pass. You can take over the crossfader at any time and keep your manual EQ and filter settings. Mix in Key highlights and filters tracks using either deck’s key, its relative major or minor, and neighbouring Camelot keys. Saved grids stay unchanged.
@@ -184,7 +184,7 @@
 
 ## What Resonance does
 
-Resonance indexes the music folders on your server and streams the same collection to your browser or phone. You can find new music through Soulseek, organise it alongside your existing files and take a playlist from the first listen through to a rehearsed DJ set.
+Resonance indexes the music folders on your server and streams the same collection to your browser or phone. You can find new music through Soulseek, organise it alongside your existing files and plan a DJ set.
 
 ### Build a music library
 
@@ -202,9 +202,9 @@ Use a **smart crate** for a collection that changes with your library, such as n
 
 **Track Analysis** shows coverage, waiting jobs and failures. Under **Overview → Background auto-analysis**, turn scheduling off, select **New tracks only**, then turn scheduling back on. Only tracks first indexed after you selected the option will run. To include the backlog again, clear the option while scheduling is off.
 
-### Plan and rehearse a set
+### Plan a set
 
-Arrange tracks in **Set Planner** and choose a master tempo, or start with the first track’s BPM. Preview the outgoing and incoming sections side by side, then step through the handovers in full-set rehearsal. The player flags missing analysis, genre conflicts and transitions where tempo sync is unavailable.
+Arrange tracks in **Set Planner** and choose a master tempo, or use the first track’s BPM. Check the estimated playing time and review tempo, key and genre warnings for each transition. Save the running order as a playlist or send it to USB Export.
 
 ### Listen on the web and on mobile
 
@@ -269,17 +269,12 @@ The web gallery was captured on **14–15 December 2026** in Midnight and Daylig
 </details>
 
 <details>
-<summary><strong>Set planning, rehearsal and export</strong></summary>
+<summary><strong>Set planning and export</strong></summary>
 
-| Set Planner | Mix compatibility |
+| Set Planner | USB Export |
 | :---: | :---: |
-| <a href="docs/screenshots/set-planner.png"><img src="docs/screenshots/set-planner.png" alt="Six-track set with a fixed 140 BPM master and five handovers" width="460"></a> | <a href="docs/screenshots/mix-preview.png"><img src="docs/screenshots/mix-preview.png" alt="Outgoing and incoming waveform sections with a genre warning" width="460"></a> |
-| Build the running order and review each handover. | Check the outro against the next intro. |
-
-| Full-set rehearsal | USB Export |
-| :---: | :---: |
-| <a href="docs/screenshots/set-rehearsal.png"><img src="docs/screenshots/set-rehearsal.png" alt="Full-set rehearsal with five selectable handovers and highlighted transition windows" width="460"></a> | <a href="docs/screenshots/export.png"><img src="docs/screenshots/export.png" alt="USB Export with an example saved playlist, paired laptop and drive selected" width="460"></a> |
-| Review each transition and check sync availability. | Choose a playlist and its destination. |
+| <a href="docs/screenshots/set-planner.png"><img src="docs/screenshots/set-planner.png" alt="Six-track set with a fixed 140 BPM master and five handovers" width="460"></a> | <a href="docs/screenshots/export.png"><img src="docs/screenshots/export.png" alt="USB Export with an example saved playlist, paired laptop and drive selected" width="460"></a> |
+| Build the running order and review each transition. | Choose a playlist and its destination. |
 
 </details>
 
